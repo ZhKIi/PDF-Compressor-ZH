@@ -29,7 +29,7 @@
 
 ## 下载与校验
 
-在 [Releases](../../releases) 下载 `PDF压缩器-汉化版.exe`（单文件绿色版，无需安装）。
+在 [Releases](../../releases) 下载 `PDFCompressor-ZH.exe`（单文件绿色版，无需安装）。
 
 v1.0.0-zh.1 版 SHA-256：
 
